@@ -4,7 +4,7 @@ Mentor Name: Sravanthi and Ravsimar
 
 Week of Internship: 1
 
-Activities: Learnt some of the javascript libraries from its documentation.Design Html pages with styling them with BootStrap.
+Activities: Learnt some of the javascript libraries from its documentation.Design Html pages with styling them with CSS.
 
 Issues/ Challenges : Learning of a new framework and programming language. Getting stuck on debugging. Learning how to deploy.
 
