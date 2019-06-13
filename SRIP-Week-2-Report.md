@@ -13,7 +13,7 @@
 
 **Issues/Challenges:** Learning of a new framework and js API. Getting stuck on Three.js. Learning how to deploy 3d objects into HTML pages.
 
-**Targets Achieved **: My equivalent work effort is 4 hours (will try to put more efforts).
+**Targets Achieved**: My equivalent work effort is 4 hours (will try to put more efforts).
 
 **Technical Learnings**: HTML, CSS, Improved my debugging skills.
 
