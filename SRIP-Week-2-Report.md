@@ -11,7 +11,7 @@
 
 **Activitie**s: Observed the experiment. Implemented HTML view for the experiment. Have got rid of git errors (with  the help of mentor)
 
-**Issues/Challenges:** Learning of a new framework and js API. Getting stuck on Three.js. Learning how to deploy 3d objects into HTML pages.
+**Issues/Challenges:** Learning of a new framework (Three.js).Learning how to deploy 3d objects into HTML pages.
 
 **Targets Achieved**: My equivalent work effort is 4 hours (will try to put more efforts).
 
