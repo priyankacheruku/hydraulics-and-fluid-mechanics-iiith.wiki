@@ -17,4 +17,4 @@
 
 **Technical Learnings**: HTML, CSS, Improved my debugging skills.
 
-**Behavioural Learnings**: Working in an open source environment with constantly interacting with fellow interns and mentors. It helps improve communication skills, teaches us a lot. Have improving patience levels through debugging the experiment. 
+**Behavioural Learnings**: Working in an open source environment with constantly interacting with fellow interns and mentors. It helps improve communication skills, teaches us a lot. It also improving patience levels by debugging the experiment. 
