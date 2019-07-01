@@ -11,7 +11,7 @@
 
 **Issues/Challenges**: Implementing  canvas. 
 
-**Targets Achieved**: My equivalent work effort is 42 hours(0+4+5+38).
+**Targets Achieved**: My equivalent work effort is 42 hours(0+4+5+33).
 
 **Technical Learnings**: Javascript-canvas,svg.
 
